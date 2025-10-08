@@ -8,7 +8,7 @@ import { Link } from "react-router";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#0B0B0C] text-gray-300 pt-12">
+    <footer className="bg-[#0B0B0C] text-gray-300 pt-12 mt-3">
       <div className="w-11/12 mx-auto">
         <div className="grid md:grid-cols-5 gap-8 items-start">
           
