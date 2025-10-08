@@ -12,7 +12,7 @@ const Home = () => {
       <Banner></Banner>
       <TrendingApp></TrendingApp>
       <div className="w-11/12 mx-auto pb-10">
-        <div className="grid lg:grid-cols-4 md:grid-cols-3 grid-cols-1 gap-4">
+        <div className="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-4">
         
       {appsData.map((app) => (
         <Card key={app.id} app={app}></Card>
