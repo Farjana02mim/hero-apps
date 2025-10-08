@@ -5,7 +5,7 @@ import { Link, NavLink } from "react-router";
 
 const Navbar = () => {
   return (
-    <div className="bg-base-100 shadow">
+    <div className="bg-base-100 shadow-md">
       <div className="w-11/12 mx-auto flex items-center justify-between h-16">
         <div className="flex items-center gap-4">
           {/* Mobile Dropdown */}

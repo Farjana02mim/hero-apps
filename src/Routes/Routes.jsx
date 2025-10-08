@@ -18,6 +18,7 @@ const router = createBrowserRouter([
       {
         index: true,
         Component: Home,
+        loader: ()=>fetch('./homepage.json'),
       },
       {
         path: '/apps',
@@ -33,10 +34,6 @@ const router = createBrowserRouter([
       },
     ],
   },
-  //   {
-  //     path: '*',
-  //     element: <ErrorPage />,
-  //   },
 ])
 
 export default router
