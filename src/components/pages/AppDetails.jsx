@@ -4,7 +4,6 @@ import useAppsData from '../Hooks/useAppsData'
 import DownloadIcon from "../../assets/icon-downloads.png"
 import RatingsIcon from "../../assets/icon-ratings.png"
 import ReviewIcon from "../../assets/icon-review.png"
-import { installedList } from '../utils/localStorage'
 import {
   BarChart,
   Bar,
@@ -14,6 +13,7 @@ import {
   ResponsiveContainer,
   CartesianGrid,
 } from 'recharts'
+import AppDetailsButton from './AppDetailsButton'
 
 const AppDetails = () => {
   const { id } = useParams()
@@ -24,7 +24,7 @@ const AppDetails = () => {
   if (loading) return <p>Loading.......</p>
   if (!app) return <p>No App Found</p>
 
-  const { title, image, downloads, ratingAvg, companyName, reviews, size, ratings, description } = app
+  const { title, image, downloads, ratingAvg, companyName, reviews, ratings, description } = app
 
   return (
     <div className='w-11/12 mx-auto my-10 space-y-10'>
@@ -67,14 +67,9 @@ const AppDetails = () => {
             </div>
           </div>
 
-          <div className='card-actions justify-end'>
-            <button
-              onClick={() => installedList(app)}
-              className='btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white'
-            >
-              Install Now ({size} MB)
-            </button>
-          </div>
+<div className='card-actions justify-end'>
+  <AppDetailsButton app={app} />
+</div>
         </div>
       </div>
 

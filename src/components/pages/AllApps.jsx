@@ -22,7 +22,7 @@ const AllApps = () => {
           <h1 className="text-5xl font-bold text-[#001931]">
             Our All Applications
           </h1>
-          <p className="text-[#627382] text-[20px]">
+          <p className="text-[#627382] text-[20px] mt-2">
             Explore All Apps on the Market developed by us. We code for Millions
           </p>
         </div>

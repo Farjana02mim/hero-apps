@@ -1,71 +1,83 @@
-import React, { useState } from 'react'
-import { loadWishlist, uninstalledFromWishlist } from '../utils/localStorage'
+import React, { useState } from "react";
+import { loadWishlist, uninstalledFromWishlist } from "../utils/localStorage";
+import DownloadIcon from "../../assets/icon-downloads.png"
+import RatingsIcon from "../../assets/icon-ratings.png"
 
 const Wishlist = () => {
-  const [wishlist, setWishlist] = useState(() => loadWishlist())
-  const [sortOrder, setSortOrder] = useState('none')
+  const [wishlist, setWishlist] = useState(() => loadWishlist());
+  const [sortOrder, setSortOrder] = useState("none");
 
-  if (!wishlist.length) return <p>No Data Available</p>
+  if (!wishlist.length) return <p>No Data Available</p>;
 
   const sortedItem = (() => {
-    if (sortOrder === 'size-asc') {
-      return [...wishlist].sort((a, b) => a.price - b.price)
-    } else if (sortOrder === 'size-desc') {
-      return [...wishlist].sort((a, b) => b.size - a.size)
+    if (sortOrder === "size-asc") {
+      return [...wishlist].sort((a, b) => a.size - b.size);
+    } else if (sortOrder === "size-desc") {
+      return [...wishlist].sort((a, b) => b.size - a.size);
     } else {
-      return wishlist
+      return wishlist;
     }
-  })()
+  })();
 
-  const handleRemove = id => {
+  const handleRemove = (id) => {
     // remove from localstorage
-    uninstalledFromWishlist(id)
+    uninstalledFromWishlist(id);
     // for ui instant update
-    setWishlist(prev => prev.filter(a => a.id !== id))
-  }
-
+    setWishlist((prev) => prev.filter((a) => a.id !== id));
+  };
 
   return (
-    <div className='space-y-6'>
-      <div className='flex justify-between py-5 items-center'>
-        <h1 className='text-3xl font-semibold'>
-          Wishlist{' '}
-          <span className='text-sm text-gray-500'>
-            ({sortedItem.length}) Apps Found.
-          </span>
+    <div className="space-y-6 bg-[#D2D2D2]">
+      <div className="w-11/12 mx-auto py-12">
+        <div className="text-center pb-4">
+          <h1 className="text-5xl font-bold text-[#001931]">
+            Your Installed Apps
+          </h1>
+          <p className="text-[#627382] text-[20px] mt-2">
+            Explore All Trending Apps on the Market developed by us
+          </p>
+        </div>
+      <div className="flex justify-between py-5 items-center">
+        <h1 className="text-2xl font-semibold">
+            {sortedItem.length} Apps Found
         </h1>
 
-        <label className='form-control w-full max-w-xs'>
+        <label className="form-control bg-[#D2D2D2] w-full max-w-xs">
           <select
-            className='select select-bordered'
+            className="select select-bordered text-[#627382] bg-[#D2D2D2]"
             value={sortOrder}
-            onChange={e => setSortOrder(e.target.value)}
+            onChange={(e) => setSortOrder(e.target.value)}
           >
-            <option value='none'>Sort by Size</option>
-            <option value='size-asc'>Low-&gt;High</option>
-            <option value='size-desc'>High-&gt;Low</option>
+            <option className="text-[#627382]" value="none">Sort by Size</option>
+            <option className="text-[#627382]"  value="size-asc">Low-&gt;High</option>
+            <option className="text-[#627382]"  value="size-desc">High-&gt;Low</option>
           </select>
         </label>
       </div>
-      <div className='space-y-3'>
-        {sortedItem.map(a => (
-          <div key={a.id} className='card card-side bg-base-100 shadow border'>
+      <div className="space-y-3">
+        {sortedItem.map((a) => (
+          <div key={a.id} className="card card-side bg-base-100 shadow">
             <figure>
               <img
-                className='w-40 h-28 object-cover'
+                className="w-[80px] h-[80px] object-cover pl-[16px] py-2.5"
                 src={a.image}
                 alt={a.title}
               />
             </figure>
-            <div className='card-body'>
-              <h3 className='card-title'>{a.title}</h3>
-              <p className='text-base-content/70'>{a.downloads}</p>
+            <div className="card-body">
+              <h3 className="text-[20px] font-medium text-[#001931]">{a.title}</h3>
+              <div className="flex items-center gap-5">
+                <span className="text-[#00D390] flex gap-1.5"><img className='h-[15px] w-[15px]' src={DownloadIcon} alt="" />{a.downloads} M</span>
+              <span className='text-[#FF8811] flex gap-1.5'><img className='h-[15px] w-[15px]' src={RatingsIcon}></img> {a.ratingAvg}</span>
+              <span className="text-[#627382]">{a.size} MB</span>
+              </div>
             </div>
-            <div className='pr-4 flex items-center gap-3'>
-              <div className='font-semibold'>${a.ratingAvg}</div>
+            <div className="pr-4 flex items-center gap-3">
+              
               <button
                 onClick={() => handleRemove(a.id)}
-                className='btn btn-outline'
+                className="btn btn-outline bg-[#00D390] text-white"
+                disabled={false} // optionally, install state check kora jay
               >
                 Uninstall
               </button>
@@ -73,9 +85,9 @@ const Wishlist = () => {
           </div>
         ))}
       </div>
-      
+      </div>
     </div>
-  )
-}
+  );
+};
 
-export default Wishlist
+export default Wishlist;
