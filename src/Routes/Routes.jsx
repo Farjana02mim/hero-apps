@@ -4,22 +4,24 @@ import Root from "../components/pages/Root/Root";
 import AllApps from "../components/pages/AllApps";
 import AppDetails from "../components/pages/AppDetails";
 import Home from "../components/Home/Home";
-import ErrorPage from "../components/pages/Errorpage";
 import Wishlist from "../components/pages/Wishlist";
+import Errorpage from "../components/pages/Errorpage"
+import RingLoading from "../components/RingLoading";
+import ErrorApp from "../components/pages/ErrorApp";
 
 // named export
 const router = createBrowserRouter([
   {
     path: "/",
     element: <Root />,
-    errorElement: <ErrorPage />,
-    hydrateFallbackElement: <p>Loading...</p>,
+    errorElement: <Errorpage />,
+    hydrateFallbackElement: <RingLoading></RingLoading>,
     children: [
       {
         index: true,
         Component: Home,
         loader: async () => {
-          const res = await fetch("./homepage.json");
+          const res = await fetch("/homepage.json");
           return res.json();
         },
       },
@@ -34,6 +36,14 @@ const router = createBrowserRouter([
       {
         path: "/appDetails/:id",
         element: <AppDetails />,
+      },
+       {
+        path: "/apps/*",
+        element: <ErrorApp />,
+      },
+      {
+        path: "*",
+        element: <Errorpage />,
       },
     ],
   },

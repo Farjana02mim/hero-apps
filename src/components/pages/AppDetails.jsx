@@ -29,7 +29,7 @@ const AppDetails = () => {
   return (
     <div className='w-11/12 mx-auto my-16 space-y-10'>
       {/* App Details Card */}
-      <div className='flex flex-row items-center gap-8'>
+      <div className='flex md:flex-row flex-col items-center gap-14'>
         <figure className='overflow-hidden'>
           <img className='w-[275px] h-[275px] object-cover' src={image} alt='app details' />
         </figure>

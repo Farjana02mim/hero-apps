@@ -32,7 +32,7 @@ const AppDetailsButton = ({ app }) => {
       className='btn bg-gradient-to-r from-[#00D390] to-[#00D390] text-white'
       disabled={installed} // Disable if installed
     >
-      {installed ? 'Uninstall' : `Install Now (${app.size} MB)`}
+      {installed ? 'Installed' : `Install Now (${app.size} MB)`}
     </button>
   );
 };

@@ -1,3 +1,5 @@
+import { toast } from "react-toastify"
+
 // Wishlist get
 export const loadWishlist = () => {
   try {
@@ -38,6 +40,8 @@ export const uninstalledFromWishlist = id => {
     localStorage.setItem('wishlist', JSON.stringify(updatedWishlist))
 
     // Remove from installed
+    
+    toast.success("Uninstalled Successfully!")
     const installed = loadInstalled()
     const updatedInstalled = installed.filter(a => a.id !== id)
     localStorage.setItem('installedApps', JSON.stringify(updatedInstalled))

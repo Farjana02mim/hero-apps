@@ -3,6 +3,7 @@ import { loadWishlist, uninstalledFromWishlist } from "../utils/localStorage";
 import DownloadIcon from "../../assets/icon-downloads.png"
 import RatingsIcon from "../../assets/icon-ratings.png"
 
+
 const Wishlist = () => {
   const [wishlist, setWishlist] = useState(() => loadWishlist());
   const [sortOrder, setSortOrder] = useState("none");
@@ -10,10 +11,10 @@ const Wishlist = () => {
   if (!wishlist.length) return <p>No Data Available</p>;
 
   const sortedItem = (() => {
-    if (sortOrder === "size-asc") {
-      return [...wishlist].sort((a, b) => a.size - b.size);
-    } else if (sortOrder === "size-desc") {
-      return [...wishlist].sort((a, b) => b.size - a.size);
+    if (sortOrder === "downloads-asc") {
+      return [...wishlist].sort((a, b) => a.downloads - b.downloads);
+    } else if (sortOrder === "downloads-desc") {
+      return [...wishlist].sort((a, b) => b.downloads - a.downloads);
     } else {
       return wishlist;
     }
@@ -49,8 +50,8 @@ const Wishlist = () => {
             onChange={(e) => setSortOrder(e.target.value)}
           >
             <option className="text-[#627382]" value="none">Sort by Size</option>
-            <option className="text-[#627382]"  value="size-asc">Low-&gt;High</option>
-            <option className="text-[#627382]"  value="size-desc">High-&gt;Low</option>
+            <option className="text-[#627382]"  value="downloads-asc">Low-&gt;High</option>
+            <option className="text-[#627382]"  value="downloads-desc">High-&gt;Low</option>
           </select>
         </label>
       </div>
