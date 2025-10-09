@@ -24,12 +24,12 @@ const Banner = () => {
       </div>
 
       {/* Buttons */}
-      <div className="flex flex-col sm:flex-row justify-center items-center gap-3 mt-4">
+      <div className="flex flex-row justify-center items-center gap-3 mt-4">
         <a
           href="https://play.google.com/store/games?hl=en"
           target="_blank"
           rel="noopener noreferrer"
-          className="btn bg-[#D2D2D2] border-gray-400 w-full sm:w-auto flex justify-center items-center gap-2 hover:opacity-90 transition"
+          className="btn bg-[#D2D2D2] border-gray-400 flex justify-center items-center gap-2 hover:opacity-90 transition"
         >
           <img src={GooglePlayIcon} className="w-5 h-5" /> Google Play
         </a>
@@ -37,7 +37,7 @@ const Banner = () => {
           href="https://www.apple.com/app-store/"
           target="_blank"
           rel="noopener noreferrer"
-          className="btn bg-[#D2D2D2] border-gray-400 w-full sm:w-auto flex justify-center items-center gap-2 hover:opacity-90 transition"
+          className="btn bg-[#D2D2D2] border-gray-400 flex justify-center items-center gap-2 hover:opacity-90 transition"
         >
           <img src={AppStore} className="w-5 h-5" /> App Store
         </a>

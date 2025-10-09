@@ -50,11 +50,11 @@ const Wishlist = () => {
 
         {/* Sort & Apps count */}
         <div className="flex flex-col md:flex-row justify-between py-5 items-start md:items-center gap-4 md:gap-0">
-          <h1 className="text-xl sm:text-2xl font-semibold">
+          <h1 className="text-xl mx-auto md:mx-0 sm:text-2xl font-semibold">
             {sortedItem.length} Apps Found
           </h1>
 
-          <label className="form-control bg-[#D2D2D2] w-full max-w-xs">
+          <label className="form-control mx-auto md:mx-0 bg-[#D2D2D2] w-full max-w-xs">
             <select
               className="select select-bordered text-[#627382] bg-[#D2D2D2]"
               value={sortOrder}

@@ -12,11 +12,11 @@ const AllApps = () => {
 
   const term = search.trim().toLowerCase();
 
-  // 🌀 Show loader while typing in search box
+  // Show loader while typing in search box
   useEffect(() => {
     if (term) {
       setSearchLoading(true);
-      const timer = setTimeout(() => setSearchLoading(false), 500); // 0.5s delay
+      const timer = setTimeout(() => setSearchLoading(false), 500);
       return () => clearTimeout(timer);
     } else {
       setSearchLoading(false);
@@ -43,11 +43,11 @@ const AllApps = () => {
 
       {/* Search Section */}
       <div className="md:flex md:justify-between py-5 items-center">
-        <h1 className="text-3xl font-semibold mb-3 md:mb-0">
+        <h1 className="text-3xl text-center md:text-start font-semibold mb-3 md:mb-0">
           ({searchedApps.length}) Apps Found
         </h1>
 
-        <label className="input bg-[#D2D2D2] flex items-center gap-2 px-2 py-1 rounded-md">
+        <label className="input bg-[#D2D2D2] mx-auto md:mx-0 flex items-center gap-2 px-2 py-1 rounded-md">
           <CiSearch className="h-5 w-5 opacity-50" />
           <input
             value={search}
