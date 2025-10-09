@@ -9,4 +9,4 @@ const RingLoading = () => {
   )
 }
 
-export default RingLoading
+export default RingLoading;

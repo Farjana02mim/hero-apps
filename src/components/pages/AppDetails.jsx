@@ -29,18 +29,18 @@ const AppDetails = () => {
   return (
     <div className='w-11/12 mx-auto my-16 space-y-10'>
       {/* App Details Card */}
-      <div className='flex md:flex-row flex-col items-center gap-14'>
+      <div className='flex md:flex-row flex-col items-center md:gap-14'>
         <figure className='overflow-hidden'>
           <img className='w-[275px] h-[275px] object-cover' src={image} alt='app details' />
         </figure>
 
-        <div className='space-y-4'>
-          <h2 className='text-3xl font-bold text-[#001931]'>{title}</h2>
+        <div className='space-y-4 mt-4 md:mt-0'>
+          <h2 className='text-2xl md:text-3xl font-bold text-[#001931]'>{title}</h2>
           <p className='text-[#627382] text-[20px] border-b-1 border-gray-400 pb-4'>
             Developed by <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2]'>{companyName}</span>
           </p>
 
-          <div className='grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-6 mt-3'>
+          <div className='grid grid-cols-3 md:gap-6 gap-4 mt-3'>
             <div className='items-center gap-3'>
               <img src={DownloadIcon} alt='' className='w-6 h-6' />
               <div>
@@ -66,7 +66,7 @@ const AppDetails = () => {
             </div>
           </div>
 
-<div className='card-actions justify-start'>
+<div className='card-actions justify-center md:justify-start'>
   <AppDetailsButton app={app} />
 </div>
         </div>
