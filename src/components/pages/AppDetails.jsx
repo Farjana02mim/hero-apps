@@ -45,7 +45,7 @@ const AppDetails = () => {
               <img src={DownloadIcon} alt='' className='w-6 h-6' />
               <div>
                 <p className='text-[#001931]'>Downloads</p>
-                <p className='text-[#001931] font-extrabold text-[40px]'>{downloads} M</p>
+                <p className='text-[#001931] font-extrabold text-[25px] md:text-[40px]'>{downloads} M</p>
               </div>
             </div>
 
@@ -53,7 +53,7 @@ const AppDetails = () => {
               <img src={RatingsIcon} alt='' className='w-6 h-6' />
               <div>
                 <p className='text-[#001931]'>Average Ratings</p>
-                <p className='text-[#001931] font-extrabold text-[40px]'>{ratingAvg}</p>
+                <p className='text-[#001931] font-extrabold text-[25px] md:text-[40px]'>{ratingAvg}</p>
               </div>
             </div>
 
@@ -61,7 +61,7 @@ const AppDetails = () => {
               <img src={ReviewIcon} alt='' className='w-6 h-6' />
               <div>
                 <p className='text-[#001931]'>Total Reviews</p>
-                <p className='text-[#001931] font-extrabold text-[40px]'>{reviews} K</p>
+                <p className='text-[#001931] font-extrabold text-[25px] md:text-[40px]'>{reviews} K</p>
               </div>
             </div>
           </div>

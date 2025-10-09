@@ -6,7 +6,6 @@ import AppDetails from "../components/pages/AppDetails";
 import Home from "../components/Home/Home";
 import Wishlist from "../components/pages/Wishlist";
 import Errorpage from "../components/pages/Errorpage"
-import RingLoading from "../components/RingLoading";
 import ErrorApp from "../components/pages/ErrorApp";
 
 // named export
@@ -15,7 +14,6 @@ const router = createBrowserRouter([
     path: "/",
     element: <Root />,
     errorElement: <Errorpage />,
-    hydrateFallbackElement: <RingLoading></RingLoading>,
     children: [
       {
         index: true,

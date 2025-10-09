@@ -4,10 +4,12 @@ import { Outlet } from 'react-router';
 import Footer from '../../Footer/Footer';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
+import RingLoading from '../../RingLoading';
 
 const Root = () => {
   return (
     <div>
+      <RingLoading></RingLoading>
       <Navbar />
       <Outlet />
       <Footer />
