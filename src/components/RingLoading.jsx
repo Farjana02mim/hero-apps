@@ -12,7 +12,7 @@ const RingLoading = () => {
   useEffect(() => {
     if (!isRouteLoading) {
       setManualLoading(true);
-      const timeout = setTimeout(() => setManualLoading(false), 700);
+      const timeout = setTimeout(() => setManualLoading(false), 500);
       return () => clearTimeout(timeout);
     }
   }, [location, isRouteLoading]);

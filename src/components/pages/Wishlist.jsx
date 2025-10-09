@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { loadWishlist, uninstalledFromWishlist } from "../utils/localStorage";
+import Error from '../../assets/App-Error.png'
 import DownloadIcon from "../../assets/icon-downloads.png";
 import RatingsIcon from "../../assets/icon-ratings.png";
 
@@ -9,7 +10,8 @@ const Wishlist = () => {
 
  if (!wishlist.length)
   return (
-    <div className="flex flex-col justify-center items-center h-[60vh]">
+    <div className="flex flex-col justify-center items-center h-[60vh] mt-7 mb-7">
+      <img className='h-[300px] w-[300px]' src={Error} alt="" />
       <h2 className="text-2xl sm:text-3xl font-semibold text-[#001931] mb-2">
         No Apps Found
       </h2>
