@@ -6,7 +6,7 @@
     "id": 1,
     "description": "PhotoSnap is a powerful photo editing app designed for everyone from casual users to professionals. It offers AI-powered filters that instantly enhance colors, lighting, and clarity in your pictures. You can remove backgrounds, add artistic effects, and fine-tune every detail with simple sliders. The app includes an advanced portrait enhancer for stunning selfies and social media posts. With one-tap presets and batch editing options, you can edit multiple photos at once. Built-in templates make it easy to create posters, story highlights, and digital artwork. Cloud sync ensures your projects are saved and accessible across all devices. Whether you’re editing for fun or professional design, PhotoSnap makes creativity effortless.",
     "size": 45,
-    "reviews": 1280,
+    "reviews": 1.28,
     "ratingAvg": 4.6,
     "downloads": 5,
     "ratings": [
@@ -24,7 +24,7 @@
     "id": 2,
     "description": "FitTrack Pro is your complete fitness and health companion, built to help you achieve your goals with ease. It tracks your workouts, daily steps, calories, and heart rate in real time. You can set personalized goals and receive insights on your progress each week. The app includes guided workout routines for all levels, from beginners to advanced athletes. You can log meals to monitor your nutrition and maintain a balanced diet. FitTrack Pro also connects with wearables and smartwatches for seamless tracking. With its interactive charts and detailed analytics, staying motivated has never been easier. Whether you want to lose weight, gain strength, or simply stay active, FitTrack Pro keeps you on track every step of the way.",
     "size": 60,
-    "reviews": 980,
+    "reviews": 0.98,
     "ratingAvg": 4.2,
     "downloads": 3,
     "ratings": [
@@ -42,7 +42,7 @@
     "id": 3,
     "description": "NoteEase is a beautifully designed note-taking app that helps you organize your thoughts effortlessly. You can create unlimited notes, checklists, and reminders with a clean and distraction-free interface. The app supports cloud sync so you can access your notes anytime, anywhere, from any device. You can also lock private notes with passwords to keep your data secure. NoteEase allows markdown formatting, image attachments, and voice notes for added flexibility. Smart search and tagging make it easy to find your notes in seconds. You can even collaborate by sharing notes with friends or teammates. Whether it’s journaling, studying, or managing tasks, NoteEase keeps your life perfectly organized.",
     "size": 25,
-    "reviews": 720,
+    "reviews": 0.72,
     "ratingAvg": 4.8,
     "downloads": 8,
     "ratings": [
@@ -60,7 +60,7 @@
     "id": 4,
     "description": "TravelMate is your ultimate travel planning companion, making every trip smooth and enjoyable. It helps you find the best flight deals, book hotels, and manage your itineraries in one place. You can track flights in real time and receive instant notifications about delays or gate changes. The app provides destination guides, maps, and must-see recommendations based on your interests. It also allows offline access to tickets, hotel bookings, and travel plans. You can create custom trip budgets and track expenses easily. TravelMate’s built-in journal lets you record memories and share them with friends. Whether you’re traveling for business or leisure, this app ensures a stress-free travel experience.",
     "size": 70,
-    "reviews": 2100,
+    "reviews": 2.1,
     "ratingAvg": 4.5,
     "downloads": 12,
     "ratings": [
@@ -78,7 +78,7 @@
     "id": 5,
     "description": "MusicFlow brings your favorite tunes to life with stunning sound quality and a sleek interface. You can stream millions of songs across genres, discover trending artists, and follow your favorite playlists. The app learns your listening habits to recommend new tracks you’ll love. With offline downloads, you can enjoy your music even without an internet connection. MusicFlow includes lyrics display, customizable themes, and equalizer controls for the perfect audio experience. Users can create, share, and collaborate on playlists with friends. The social section lets you see what others are listening to in real time. Whether you’re relaxing, studying, or working out, MusicFlow sets the perfect rhythm for every moment.",
     "size": 80,
-    "reviews": 3300,
+    "reviews": 3.3,
     "ratingAvg": 4.3,
     "downloads": 25,
     "ratings": [
@@ -96,7 +96,7 @@
     "id": 6,
     "description": "EduQuest is an innovative learning platform designed for students, teachers, and lifelong learners. It offers thousands of interactive video lessons across subjects like math, science, technology, and arts. The app adapts to your learning pace and provides personalized recommendations. You can take quizzes, track progress, and earn digital badges as you complete courses. Teachers can create assignments, monitor student performance, and share resources instantly. EduQuest supports offline learning so you can download and study anytime. With a vibrant community forum, learners can discuss ideas and solve problems together. Whether you’re preparing for exams or exploring new skills, EduQuest makes education fun and engaging.",
     "size": 95,
-    "reviews": 2700,
+    "reviews": 2.7,
     "ratingAvg": 4.7,
     "downloads": 15,
     "ratings": [
@@ -114,7 +114,7 @@
     "id": 7,
     "description": "TaskHero helps you stay organized and productive every single day. You can create to-do lists, set reminders, and prioritize your tasks with an intuitive drag-and-drop interface. The app syncs automatically across all your devices, ensuring you never miss an important deadline. Smart suggestions help you group similar tasks and plan your day efficiently. You can also collaborate with team members by sharing project boards. Built-in analytics show how you spend your time, helping you improve productivity. TaskHero’s dark mode and customizable themes give it a modern, distraction-free look. Whether it’s work, study, or personal goals, TaskHero turns chaos into clarity.",
     "size": 30,
-    "reviews": 1650,
+    "reviews": 1.65,
     "ratingAvg": 4.5,
     "downloads": 8,
     "ratings": [
@@ -132,7 +132,7 @@
     "id": 8,
     "description": "Foodiez brings your favorite restaurants right to your doorstep. With thousands of partner restaurants, you can browse cuisines, explore menus, and order meals with just a few taps. The app includes filters for dietary preferences such as vegan, gluten-free, and low-calorie options. Real-time tracking lets you follow your delivery every step of the way. You can save favorite dishes, schedule orders, and earn reward points with every purchase. Foodiez also features reviews and ratings from other food lovers to help you choose wisely. The in-app chat support ensures quick help if any issue arises. Whether it’s breakfast, lunch, or midnight cravings, Foodiez makes food delivery fast and fun.",
     "size": 55,
-    "reviews": 4100,
+    "reviews": 4.1,
     "ratingAvg": 4.4,
     "downloads": 25,
     "ratings": [
@@ -150,7 +150,7 @@
     "id": 9,
     "description": "MindBloom is your personal mental wellness and meditation companion. It offers guided sessions for stress relief, focus, sleep improvement, and emotional balance. The app includes calming soundscapes, nature sounds, and breathing exercises to help you relax anytime. You can track your mood and journal your thoughts daily to monitor your progress. MindBloom’s AI assistant provides personalized tips for mental clarity and positivity. There’s also a daily gratitude challenge that boosts motivation and self-reflection. With its clean, soothing design, it feels like therapy in your pocket. Start each day with calmness and end it with peace using MindBloom.",
     "size": 40,
-    "reviews": 2200,
+    "reviews": 2.2,
     "ratingAvg": 4.9,
     "downloads": 10,
     "ratings": [
@@ -168,7 +168,7 @@
     "id": 10,
     "description": "ShopEase makes online shopping easier, faster, and more rewarding than ever. You can browse millions of products across categories like fashion, electronics, and home essentials. The app offers exclusive discounts, lightning deals, and personalized recommendations. Secure payment options and real-time order tracking ensure a hassle-free experience. Users can compare prices, read verified reviews, and check seller ratings before purchase. The built-in wishlist helps you save items for later, and push notifications alert you about price drops. ShopEase also features one-day delivery in select locations. Whether you’re shopping for daily needs or special gifts, ShopEase brings the best of online retail to your fingertips.",
     "size": 85,
-    "reviews": 5200,
+    "reviews": 5.2,
     "ratingAvg": 4.3,
     "downloads": 30,
     "ratings": [
@@ -186,7 +186,7 @@
     "id": 11,
     "description": "SafeGuard VPN keeps your online activity private and secure wherever you go. With one tap, it encrypts your internet traffic and hides your IP address from hackers or trackers. The app offers servers in over 80 countries, giving you fast and stable connections worldwide. You can stream your favorite shows, access blocked websites, and browse safely on public Wi-Fi. It doesn’t log any user data, ensuring complete anonymity. Automatic reconnection protects you even if your connection drops. SafeGuard VPN also includes an ad blocker and malware protection feature. Whether you’re working remotely or just surfing online, SafeGuard VPN ensures your privacy stays intact.",
     "size": 50,
-    "reviews": 3100,
+    "reviews": 3.1,
     "ratingAvg": 4.6,
     "downloads": 18,
     "ratings": [
@@ -204,7 +204,7 @@
     "id": 12,
     "description": "BudgetBuddy is your personal finance manager designed to help you save more and spend wisely. You can easily track income, expenses, and bills in real-time. The app automatically categorizes your spending into food, travel, entertainment, and other sections. You can set monthly budgets and get alerts when you’re close to exceeding them. Visual charts and graphs make it easy to see where your money goes. BudgetBuddy also helps you set savings goals and provides weekly insights to improve financial habits. With cloud backup and secure encryption, your financial data stays safe. Manage your money smartly and achieve your financial dreams with BudgetBuddy.",
     "size": 35,
-    "reviews": 2900,
+    "reviews": 2.9,
     "ratingAvg": 4.8,
     "downloads": 9,
     "ratings": [
@@ -222,7 +222,7 @@
     "id": 13,
     "description": "LangGo makes learning new languages fun, easy, and effective for everyone. The app supports over 20 languages, including English, Spanish, Japanese, and French. Each lesson uses interactive games, quizzes, and pronunciation exercises to keep you engaged. You can practice real-life conversations using the built-in AI chat assistant. LangGo tracks your daily progress and motivates you with streak rewards. The offline mode allows you to continue learning even without the internet. Speech recognition helps you perfect your accent with instant feedback. From beginners to advanced learners, LangGo brings fluency to your fingertips.",
     "size": 70,
-    "reviews": 4300,
+    "reviews": 4.3,
     "ratingAvg": 4.7,
     "downloads": 20,
     "ratings": [
@@ -240,7 +240,7 @@
     "id": 14,
     "description": "WeatherWise gives you accurate and detailed weather forecasts, anytime, anywhere. It provides real-time updates on temperature, humidity, wind speed, and air quality. The app includes a 7-day forecast and radar maps for rain, storms, and clouds. You can customize weather alerts for your specific region to stay prepared. The sunrise and sunset tracker helps plan outdoor activities easily. Its minimal design and smooth animations make checking the weather a pleasant experience. You can also view weather trends and climate patterns for travel planning. Whether it’s a sunny beach day or a stormy night, WeatherWise keeps you informed every moment.",
     "size": 45,
-    "reviews": 2600,
+    "reviews": 2.6,
     "ratingAvg": 4.4,
     "downloads": 11,
     "ratings": [
@@ -258,7 +258,7 @@
     "id": 15,
     "description": "DocuScan turns your smartphone into a high-quality document scanner within seconds. You can scan receipts, notes, business cards, and even whiteboards with precision. The app automatically crops and enhances images for a clear, professional look. OCR technology allows you to extract and edit text directly from scanned documents. You can organize files into folders and export them as PDFs or images. Cloud integration with Google Drive and Dropbox ensures safe backup and easy sharing. The app also supports batch scanning for multiple pages at once. Whether you’re a student or a business professional, DocuScan makes paperwork fast, simple, and efficient.",
     "size": 40,
-    "reviews": 3700,
+    "reviews": 3.7,
     "ratingAvg": 4.5,
     "downloads": 15,
     "ratings": [
@@ -276,7 +276,7 @@
     "id": 16,
     "description": "QuickNews keeps you updated with breaking news and trending stories from around the world. It curates content from trusted global sources and local outlets, ensuring balanced and factual reporting. You can personalize your feed by selecting favorite topics such as technology, politics, entertainment, or sports. The app includes short summaries for busy readers who want to stay informed quickly. Push notifications alert you instantly about important headlines and live updates. QuickNews also supports offline reading for convenience while traveling. With its clean design and minimal ads, reading becomes smooth and distraction-free. Stay informed, stay ahead with QuickNews.",
     "size": 42,
-    "reviews": 5100,
+    "reviews": 5.1,
     "ratingAvg": 4.3,
     "downloads": 28,
     "ratings": [
@@ -294,7 +294,7 @@
     "id": 17,
     "description": "GameZone is the ultimate platform for gamers, offering the latest releases, news, and community interaction. You can browse a vast collection of mobile and console games with detailed reviews and gameplay videos. The app includes personalized recommendations based on your favorite genres. Gamers can create profiles, join groups, and participate in tournaments. Daily leaderboards and achievement badges make the experience more competitive and fun. GameZone also keeps you updated with exclusive game deals and early access events. Built-in forums allow discussions and strategy sharing with global players. Whether you’re casual or hardcore, GameZone connects you to the heart of gaming.",
     "size": 90,
-    "reviews": 6800,
+    "reviews": 6.8,
     "ratingAvg": 4.5,
     "downloads": 35,
     "ratings": [
@@ -312,7 +312,7 @@
     "id": 18,
     "description": "MediTrack helps you manage your medications, doctor visits, and health records in one place. You can set pill reminders with notifications to ensure you never miss a dose. The app stores prescriptions, lab reports, and vaccination records securely. It also lets you share important medical information with your doctor or family members. MediTrack provides health tips and insights based on your habits and medical data. You can monitor vital signs like blood pressure and glucose through connected devices. With its intuitive design and secure backup, your health information stays organized and safe. MediTrack empowers you to take control of your wellness with confidence.",
     "size": 65,
-    "reviews": 3200,
+    "reviews": 3.2,
     "ratingAvg": 4.7,
     "downloads": 12,
     "ratings": [
@@ -330,7 +330,7 @@
     "id": 19,
     "description": "Craftify is a creative design tool for artists, marketers, and small businesses. You can create posters, social media posts, flyers, and logos using customizable templates. The app features drag-and-drop editing, fonts, icons, and stock photos for every need. You can save your designs in high resolution and share them instantly on social platforms. Craftify also includes brand kits to help maintain consistent colors and logos. Collaborative mode allows teams to edit and comment on projects in real time. Offline editing ensures productivity even without an internet connection. With Craftify, creativity meets simplicity for professionals and beginners alike.",
     "size": 75,
-    "reviews": 4400,
+    "reviews": 4.4,
     "ratingAvg": 4.6,
     "downloads": 19,
     "ratings": [
@@ -348,7 +348,7 @@
     "id": 20,
     "description": "RideNow offers quick, affordable, and reliable rides at your fingertips. You can book cars, bikes, or shared rides with just one tap. The app shows nearby drivers, estimated fares, and arrival times instantly. Real-time GPS tracking ensures safety and transparency during every trip. You can schedule rides in advance or book immediately based on your convenience. RideNow also includes multiple payment options, including cashless methods for ease. Safety features like driver verification and emergency sharing give peace of mind. Whether it’s a daily commute or a night out, RideNow gets you there on time and stress-free.",
     "size": 68,
-    "reviews": 5900,
+    "reviews": 5.9,
     "ratingAvg": 4.4,
     "downloads": 40,
     "ratings": [
@@ -366,7 +366,7 @@
     "id": 21,
     "description": "BookNest is your personal library in your pocket, giving you access to thousands of e-books across genres. Whether you love fantasy, mystery, romance, or science fiction, you’ll find curated collections suited to your taste. The app includes features like adjustable fonts, dark mode, and bookmarking for a comfortable reading experience. You can highlight favorite passages and add personal notes while reading. BookNest syncs progress across all devices so you can pick up right where you left off. Daily recommendations and trending book lists keep your reading list fresh. Offline access lets you enjoy books anywhere, even without an internet connection. With BookNest, every reader finds their perfect story.",
     "size": 85,
-    "reviews": 2100,
+    "reviews": 2.1,
     "ratingAvg": 4.6,
     "downloads": 27,
     "ratings": [
@@ -384,7 +384,7 @@
     "id": 22,
     "description": "SmartHome brings all your connected devices under one roof, offering full control from your smartphone. You can manage lights, fans, security cameras, and thermostats with simple taps or voice commands. The app supports integration with popular assistants like Alexa and Google Home. Automated routines let you create personalized schedules for comfort and efficiency. Real-time notifications alert you about unusual activity for better home safety. Energy-saving insights help you reduce costs and environmental impact. The interface is sleek, secure, and customizable to suit your household. SmartHome turns any house into a truly intelligent living space.",
     "size": 75,
-    "reviews": 1400,
+    "reviews": 1.4,
     "ratingAvg": 4.3,
     "downloads": 12,
     "ratings": [
@@ -402,7 +402,7 @@
     "id": 23,
     "description": "RideLink revolutionizes city commuting by offering safe, affordable, and fast rides anytime you need them. Book a car, bike, or shared vehicle instantly through an easy-to-use interface. Real-time tracking keeps you informed about your driver’s location and estimated arrival. Transparent pricing ensures no surprises at the end of your trip. RideLink prioritizes safety with driver background checks and 24/7 support. You can also earn ride credits through loyalty rewards and referrals. Multi-language support makes it convenient for travelers across regions. Wherever you go, RideLink keeps your journey smooth, reliable, and stress-free.",
     "size": 68,
-    "reviews": 4500,
+    "reviews": 4.5,
     "ratingAvg": 4.4,
     "downloads": 80,
     "ratings": [
@@ -420,7 +420,7 @@
     "id": 24,
     "description": "CodeMate is a lightweight yet powerful code editor and compiler for developers on the go. It supports popular programming languages like C++, Java, Python, and JavaScript. The app includes syntax highlighting, auto-completion, and debugging tools for a smooth coding experience. Cloud sync ensures your projects are accessible across all devices. You can test, run, and share your code directly within the app. A built-in terminal and GitHub integration enhance professional workflows. Offline support allows coding without internet interruptions. Whether you’re a beginner or a pro, CodeMate empowers you to create anytime, anywhere.",
     "size": 95,
-    "reviews": 1700,
+    "reviews": 1.7,
     "ratingAvg": 4.8,
     "downloads": 12,
     "ratings": [
@@ -438,7 +438,7 @@
     "id": 25,
     "description": "FitnessPal is your all-in-one companion for health, exercise, and nutrition tracking. It provides personalized workout routines based on your fitness goals. You can log meals, calories, and water intake easily using the barcode scanner. The app tracks your daily progress with charts and performance insights. Integration with wearables helps you monitor steps, heart rate, and sleep patterns. FitnessPal also includes guided workout videos and expert diet plans for motivation. Community challenges encourage friendly competition and accountability. With FitnessPal, reaching your fitness goals becomes simple, structured, and sustainable.",
     "size": 60,
-    "reviews": 3100,
+    "reviews": 3.1,
     "ratingAvg": 4.7,
     "downloads": 50,
     "ratings": [
@@ -456,7 +456,7 @@
     "id": 26,
     "description": "ArtBoard is a professional digital drawing and painting app for artists of all skill levels. You can create stunning illustrations using a variety of brushes, layers, and textures. The app supports high-resolution canvases for detailed artwork. Customizable color palettes and blending tools give you full creative control. ArtBoard also includes tutorials and templates to help beginners get started. You can export your artwork in multiple formats and share it directly on social media. With pressure sensitivity support, it works perfectly with stylus devices. Whether you’re sketching, painting, or designing, ArtBoard makes creativity seamless and enjoyable.",
     "size": 110,
-    "reviews": 1900,
+    "reviews": 1.9,
     "ratingAvg": 4.6,
     "downloads": 18,
     "ratings": [
@@ -474,7 +474,7 @@
     "id": 27,
     "description": "QuizArena is the ultimate app for trivia enthusiasts and learners alike. You can challenge yourself with thousands of quizzes across topics like history, science, sports, and pop culture. The app features timed quizzes, leaderboards, and daily challenges to keep you motivated. You can create custom quizzes for friends or join multiplayer tournaments. Progress tracking and achievements reward learning consistency. QuizArena also offers hints and explanations to improve knowledge while playing. With its intuitive interface and diverse question formats, learning becomes fun and interactive. Whether preparing for exams or enjoying casual trivia, QuizArena makes every quiz an exciting adventure.",
     "size": 40,
-    "reviews": 1500,
+    "reviews": 1.5,
     "ratingAvg": 4.5,
     "downloads": 10,
     "ratings": [
@@ -492,7 +492,7 @@
     "id": 28,
     "description": "StreamZone is your gateway to endless entertainment, offering movies, TV shows, and live channels. You can browse curated content, trending titles, and personalized recommendations. The app supports high-definition streaming with minimal buffering. Offline download lets you watch your favorite shows anytime, anywhere. StreamZone also provides multiple user profiles, parental controls, and watchlists for organization. Integration with smart TVs and casting devices makes viewing more convenient. Exclusive releases, live sports, and interactive features enhance your streaming experience. With StreamZone, entertainment is always on-demand, immersive, and accessible at your fingertips.",
     "size": 150,
-    "reviews": 6000,
+    "reviews": 6,
     "ratingAvg": 4.3,
     "downloads": 100,
     "ratings": [

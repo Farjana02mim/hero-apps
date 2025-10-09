@@ -1,15 +1,16 @@
 import React from 'react';
 import DownloadIcon from "../../assets/icon-downloads.png"
 import RatingsIcon from "../../assets/icon-ratings.png"
+import { Link } from 'react-router';
 
 const Card = ({app}) => {
   // console.log(app)
 
-const {title, image, downloads, ratingAvg} = app;
+const {title, image, downloads, ratingAvg ,id} = app;
 
     return (
 
-          <div className="card bg-base-100 shadow-md hover:scale-105 transition ease-in-out">
+          <Link to={`/appDetails/${id}`} className="card bg-base-100 shadow-md hover:scale-105 transition ease-in-out">
   <div className='p-4'>
     <figure>
     <img className='w-full h-[250px] rounded-xl'
@@ -25,7 +26,7 @@ const {title, image, downloads, ratingAvg} = app;
     
   </div>
   </div>
-</div>
+</Link>
     );
 };
 

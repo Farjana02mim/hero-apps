@@ -106,7 +106,7 @@ const Navbar = () => {
           </li>
           <li>
             <NavLink
-              to="/installationDetails"
+              to="/wishlist"
               className={({ isActive }) =>
                 isActive
                   ? "text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2] font-semibold"
