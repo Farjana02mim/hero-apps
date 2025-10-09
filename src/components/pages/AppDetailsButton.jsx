@@ -25,7 +25,7 @@ const AppDetailsButton = ({ app }) => {
   return (
     <button
       onClick={installed ? handleUninstall : handleInstall}
-      className='btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white'
+      className='btn bg-gradient-to-r from-[#00D390] to-[#00D390] text-white'
       disabled={installed} // Disable if installed
     >
       {installed ? 'Uninstall' : `Install Now (${app.size} MB)`}

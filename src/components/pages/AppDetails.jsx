@@ -27,55 +27,54 @@ const AppDetails = () => {
   const { title, image, downloads, ratingAvg, companyName, reviews, ratings, description } = app
 
   return (
-    <div className='w-11/12 mx-auto my-10 space-y-10'>
+    <div className='w-11/12 mx-auto my-16 space-y-10'>
       {/* App Details Card */}
-      <div className='card bg-base-100 border shadow-sm'>
-        <figure className='h-84 overflow-hidden'>
-          <img className='w-full object-cover' src={image} alt='app details' />
+      <div className='flex flex-row items-center gap-8'>
+        <figure className='overflow-hidden'>
+          <img className='w-[275px] h-[275px] object-cover' src={image} alt='app details' />
         </figure>
 
-        <div className='card-body space-y-4'>
-          <h2 className='card-title text-3xl font-semibold'>{title}</h2>
-          <p className='text-gray-600'>
-            Developed by <span className='font-medium'>{companyName}</span>
+        <div className='space-y-4'>
+          <h2 className='text-3xl font-bold text-[#001931]'>{title}</h2>
+          <p className='text-[#627382] text-[20px] border-b-1 border-gray-400 pb-4'>
+            Developed by <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2]'>{companyName}</span>
           </p>
-          <hr />
 
-          <div className='grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-6'>
-            <div className='flex items-center gap-3'>
+          <div className='grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-6 mt-3'>
+            <div className='items-center gap-3'>
               <img src={DownloadIcon} alt='' className='w-6 h-6' />
               <div>
-                <p className='font-semibold'>Downloads</p>
-                <p>{downloads} M</p>
+                <p className='text-[#001931]'>Downloads</p>
+                <p className='text-[#001931] font-extrabold text-[40px]'>{downloads} M</p>
               </div>
             </div>
 
-            <div className='flex items-center gap-3'>
+            <div className='items-center gap-3'>
               <img src={RatingsIcon} alt='' className='w-6 h-6' />
               <div>
-                <p className='font-semibold'>Average Ratings</p>
-                <p>{ratingAvg} ★</p>
+                <p className='text-[#001931]'>Average Ratings</p>
+                <p className='text-[#001931] font-extrabold text-[40px]'>{ratingAvg}</p>
               </div>
             </div>
 
-            <div className='flex items-center gap-3'>
+            <div className='items-center gap-3'>
               <img src={ReviewIcon} alt='' className='w-6 h-6' />
               <div>
-                <p className='font-semibold'>Total Reviews</p>
-                <p>{reviews} K</p>
+                <p className='text-[#001931]'>Total Reviews</p>
+                <p className='text-[#001931] font-extrabold text-[40px]'>{reviews} K</p>
               </div>
             </div>
           </div>
 
-<div className='card-actions justify-end'>
+<div className='card-actions justify-start'>
   <AppDetailsButton app={app} />
 </div>
         </div>
       </div>
 
       {/* Ratings Chart */}
-      <div className='bg-white p-6 shadow rounded-xl'>
-        <h3 className='text-2xl font-semibold mb-4'>Ratings</h3>
+      <div className='border-t-1 border-b-1 border-gray-400'>
+        <h3 className='text-2xl font-semibold mt-4 mb-4'>Ratings</h3>
         <ResponsiveContainer width='100%' height={300}>
           <BarChart
             data={[...ratings].reverse()}
@@ -92,7 +91,7 @@ const AppDetails = () => {
       </div>
 
       {/* Description Section */}
-      <div className='bg-white p-6 shadow rounded-xl'>
+      <div className=''>
         <h3 className='text-2xl font-semibold mb-3'>Description</h3>
         <p className='text-gray-700 leading-relaxed'>{description}</p>
       </div>

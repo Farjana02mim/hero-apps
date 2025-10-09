@@ -16,7 +16,6 @@ const AllApps = () => {
     : apps;
 
   return (
-    <div className="bg-[#D2D2D2]">
       <div className="w-11/12 mx-auto pb-10">
         <div className="text-center pt-10 pb-10">
           <h1 className="text-5xl font-bold text-[#001931]">
@@ -66,7 +65,6 @@ const AllApps = () => {
           </div>
         )}
       </div>
-    </div>
   );
 };
 

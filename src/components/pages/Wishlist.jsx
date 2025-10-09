@@ -27,7 +27,7 @@ const Wishlist = () => {
   };
 
   return (
-    <div className="space-y-6 bg-[#D2D2D2]">
+    <div className="space-y-6">
       <div className="w-11/12 mx-auto py-12">
         <div className="text-center pb-4">
           <h1 className="text-5xl font-bold text-[#001931]">

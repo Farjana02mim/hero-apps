@@ -8,7 +8,7 @@ const Home = () => {
   const appsData = useLoaderData();
   // console.log(appsData)
   return (
-    <div className="min-h-20 bg-[#D2D2D2]">
+    <div className="min-h-20">
       <Banner></Banner>
       <TrendingApp></TrendingApp>
       <div className="w-11/12 mx-auto pb-10">
